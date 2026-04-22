@@ -60,7 +60,7 @@ TEAM-RED/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/TEAM-RED.git
+git clone https://github.com/tmathew396-byte/FSD-Project-TeamGREEN.git
 cd TEAM-RED
 ```
 
